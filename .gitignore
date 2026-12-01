@@ -89,3 +89,7 @@ service-account*.json
 *.swp
 *~
 .claude/settings.local.json
+
+# ---------- Claude hooks state ----------
+.claude/.build-state/
+evals/.runs/

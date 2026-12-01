@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "indentation": {
+    "spaces": 4
+  },
+  "lineLength": 120,
+  "maximumBlankLines": 1,
+  "indentBlankLines": false,
+  "indentSwitchCaseLabels": false,
+  "indentConditionalCompilationBlocks": true,
+  "lineBreakBeforeControlFlowKeywords": false,
+  "lineBreakBeforeEachArgument": true,
+  "multilineTrailingCommaBehavior": "neverUsed",
+  "orderedImports": {
+    "includeConditionalImports": false,
+    "shouldGroupImports": false
+  },
+  "respectsExistingLineBreaks": true
+}
