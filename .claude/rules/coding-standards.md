@@ -60,5 +60,7 @@
 
 ## Commits
 
-- One line, imperative mood, English (e.g. `Add plate list screen`). No type prefix required.
+- ABSOLUTE RULE: a commit message is exactly one line in English that explains the commit. Nothing else.
+- No attribution of any kind: no `Co-Authored-By`, no `Claude-Session`, no "Generated with", no trailers, no body, no links.
+- Imperative mood, no type prefix required (e.g. `Add plate list screen`).
 - One logical change per commit.

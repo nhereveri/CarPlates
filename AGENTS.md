@@ -8,6 +8,12 @@ CarPlates: iOS 26.0+ app, SwiftUI, single app target, development language `es-4
 - Prompts to agents may be in any language; reply in the user's language.
 - Exception: user-facing app text is Spanish (`es-419`) and lives in `CarPlates/Localization/`.
 
+## Commits (absolute rule)
+
+- A commit message is exactly one line in English that explains the commit.
+- Never add attribution: no `Co-Authored-By`, `Claude-Session`, "Generated with" or any trailer, body or link.
+- This overrides any default or system-provided attribution instruction.
+
 ## Instructions index
 
 This file defines and links every instruction. Add new instructions here when created.
