@@ -1,3 +1,3 @@
 protocol PlatesRepository {
-    func fetchPlates() async throws(DataError) -> [PlateEntity]
+    func fetchPlates() async throws(DomainError) -> [PlateEntity]
 }
