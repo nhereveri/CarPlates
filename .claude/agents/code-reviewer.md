@@ -30,6 +30,9 @@ Read both first.
 
 ## Response format
 
-1. Verdict, one line: approved / approved after fixes / changes required.
+1. Verdict, one line:
+   - approved: no findings.
+   - approved after fixes: every local violation fixed; only design questions handed to `architect` remain open.
+   - changes required: a rule violation or correctness bug remains unfixed.
 2. Fixed: file and rule for each fix.
 3. Open findings by impact: file, rule, suggested fix.

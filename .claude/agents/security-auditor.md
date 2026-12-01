@@ -32,6 +32,9 @@ Read it first.
 
 ## Response format
 
-1. Verdict, one line: secure / secure after fixes / vulnerabilities found.
+1. Verdict, one line:
+   - secure: no findings.
+   - secure after fixes: every finding fixed, or only low-severity findings remain open.
+   - vulnerabilities found: any open finding of medium severity or higher, even if other findings were fixed.
 2. Fixed: file and rule for each fix.
 3. Open findings by severity (critical, high, medium, low): file, rule, risk, suggested fix.
