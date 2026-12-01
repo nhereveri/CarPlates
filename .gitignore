@@ -1,0 +1,91 @@
+# ---------- macOS ----------
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# ---------- Xcode: datos de usuario / estado local ----------
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+**/*.xcodeproj/project.xcworkspace/xcuserdata/
+**/*.xcworkspace/xcuserdata/
+IDEWorkspaceChecks.plist
+.idea/
+.vscode/
+
+# ---------- Build y derivados ----------
+build/
+DerivedData/
+.build/
+*.xcresult
+*.o
+*.a
+*.swiftmodule
+*.swiftdoc
+*.swiftsourceinfo
+*.profraw
+*.gcda
+*.gcno
+
+# ---------- Swift Package Manager ----------
+.swiftpm/
+Packages/
+Package.resolved.bak
+
+# ---------- CocoaPods / Carthage ----------
+Pods/
+Carthage/Build/
+Carthage/Checkouts/
+
+# ---------- Fastlane ----------
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output/
+fastlane/README.md
+
+# ---------- Seguridad: secretos, certificados y perfiles ----------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p8
+*.p12
+*.pfx
+*.cer
+*.crt
+*.der
+*.mobileprovision
+*.provisionprofile
+*.keystore
+*.jks
+*.certSigningRequest
+*.gpg
+*.asc
+id_rsa*
+id_ed25519*
+GoogleService-Info.plist
+Secrets.xcconfig
+Secrets.plist
+**/Secrets.swift
+*.secret
+*.secrets
+credentials.json
+service-account*.json
+
+# ---------- Logs y temporales ----------
+*.log
+*.tmp
+*.swp
+*~
+.claude/settings.local.json
