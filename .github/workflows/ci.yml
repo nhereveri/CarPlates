@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Secret scan
+        run: python3 .claude/hooks/scan-repo-secrets.py
+      - name: Rule checks
+        run: python3 .claude/hooks/check-swift.py --all
+      - name: Format lint
+        run: xcrun swift-format lint --strict --recursive --configuration .swift-format CarPlates CarPlatesTests
+      - name: Build and test
+        run: |
+          xcodebuild test \
+            -project CarPlates.xcodeproj \
+            -scheme CarPlates \
+            -destination 'platform=iOS Simulator,name=iPhone 16' \
+            CODE_SIGNING_ALLOWED=NO
