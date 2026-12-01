@@ -93,3 +93,7 @@ service-account*.json
 # ---------- Claude hooks state ----------
 .claude/.build-state/
 evals/.runs/
+
+# ---------- Python bytecode ----------
+__pycache__/
+*.pyc
