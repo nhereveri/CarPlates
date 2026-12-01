@@ -34,12 +34,14 @@ This file defines and links every instruction. Add new instructions here when cr
 | Security audit skill | `.claude/skills/security-audit/SKILL.md` |
 | Eval judge agent | `.claude/agents/eval-judge.md` |
 | Run evals skill | `.claude/skills/run-evals/SKILL.md` |
+| Plans skill | `.claude/skills/plans/SKILL.md` |
 | Hooks and permissions | `.claude/settings.json`, `.claude/hooks/` |
 | CI | `.github/workflows/ci.yml` |
 
 ## Docs
 
 - `docs/architecture/`: architecture overview and ADRs.
+- `docs/plans/`: project plans, managed with the `plans` skill.
 - `evals/`: agent eval cases (`evals/README.md`).
 
 ## Project layout
